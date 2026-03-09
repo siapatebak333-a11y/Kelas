@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏫 KELAS YUZZ - Maharaja Ayub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0f0c1f, #1a1a3a);
+            min-height: 100vh;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 1300px;
+            width: 100%;
+            background: #0d1b3a;
+            border-radius: 40px;
+            padding: 30px;
+            box-shadow: 0 0 60px rgba(138, 43, 226, 0.6);
+            border: 4px solid #9b59b6;
+        }
+        
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            color: #c77dff;
+            text-shadow: 0 0 15px #8a2be2, 0 0 30px #4b0082;
+            font-size: 52px;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+        
+        .header p {
+            color: #b294ff;
+            font-size: 18px;
+            font-style: italic;
+        }
+        
+        /* PENGURUS INTI */
+        .pengurus-inti {
+            background: #1e1a3a;
+            border: 3px solid #b87cf7;
+            border-radius: 30px;
+            padding: 25px;
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            color: #e5c3ff;
+            font-size: 32px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 25px;
+            border-bottom: 3px dashed #b87cf7;
+            padding-bottom: 10px;
+        }
+        
+        .inti-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            justify-content: center;
+        }
+        
+        .card-inti {
+            background: #2a1e4a;
+            border: 2px solid #c27ef0;
+            border-radius: 20px;
+            padding: 20px 10px;
+            text-align: center;
+            box-shadow: 0 8px 0 #4a1e6a;
+            transition: transform 0.2s;
+        }
+        
+        .card-inti:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 0 #4a1e6a;
+        }
+        
+        .foto-bulat {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(145deg, #b87cf7, #6a0dad);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: white;
+            border: 4px solid white;
+            box-shadow: 0 0 20px #b87cf7;
+        }
+        
+        .nama {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            margin: 10px 0 5px;
+        }
+        
+        .jabatan {
+            background: #6a0dad;
+            color: white;
+            padding: 6px 15px;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 14px;
+            letter-spacing: 1px;
+            border: 2px solid #c77dff;
+        }
+        
+        /* ANGGOTA */
+        .anggota-section {
+            background: #16122e;
+            border: 3px solid #7d5ba6;
+            border-radius: 30px;
+            padding: 25px;
+        }
+        
+        .anggota-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 15px;
+        }
+        
+        .card-anggota {
+            background: #1f1946;
+            border: 2px solid #a16ed4;
+            border-radius: 15px;
+            padding: 15px 5px;
+            text-align: center;
+            transition: all 0.2s;
+        }
+        
+        .card-anggota:hover {
+            background: #2e2266;
+            border-color: #d9a6ff;
+            transform: scale(1.02);
+        }
+        
+        .foto-kecil {
+            width: 70px;
+            height: 70px;
+            background: #8b5ed6;
+            border-radius: 50%;
+            margin: 0 auto 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            color: white;
+            border: 3px solid #c28bff;
+        }
+        
+        .nama-anggota {
+            font-size: 16px;
+            font-weight: bold;
+            color: #e6d2ff;
+        }
+        
+        /* CATATAN */
+        .footer-note {
+            margin-top: 30px;
+            text-align: center;
+            color: #b29cdb;
+            font-size: 14px;
+            border-top: 1px dashed #7b5fa6;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- HEADER KELAS -->
+        <div class="header">
+            <h1>👑 MTS KHOIROTUL 👑</h1>
+            <p>✨ Struktur Organisasi Kelas VII </X-TI>| 2025/2026 ✨</p>
+        </div>
+        
+        <!-- PENGURUS INTI -->
+        <div class="pengurus-inti">
+            <div class="section-title">📌 PENGURUS INTI</div>
+            <div class="inti-grid">
+                
+                <!-- KETUA KELAS: SULTAN -->
+                <div class="card-inti">
+                    <div class="foto-bulat">👑</div>
+                    <div class="nama">SULTAN</div>
+                    <div class="jabatan">KETUA KELAS</div>
+                </div>
+                
+                <!-- WAKIL KETUA: CEVIN -->
+                <div class="card-inti">
+                    <div class="foto-bulat">⚡</div>
+                    <div class="nama">CEVIN</div>
+                    <div class="jabatan">WAKIL KETUA</div>
+                </div>
+                
+                <!-- SEKRETARIS: TASYA -->
+                <div class="card-inti">
+                    <div class="foto-bulat">📋</div>
+                    <div class="nama">TASYA</div>
+                    <div class="jabatan">SEKRETARIS</div>
+                </div>
+                
+                <!-- BENDAHARA: MIKA -->
+                <div class="card-inti">
+                    <div class="foto-bulat">💰</div>
+                    <div class="nama">MIKA</div>
+                    <div class="jabatan">BENDAHARA</div>
+                </div>
+                
+            </div>
+        </div>
+        
+        <!-- ANGGOTA KELAS -->
+        <div class="anggota-section">
+            <div class="section-title">👥 ANGGOTA KELAS (32 SISWA)</div>
+            
+            <div class="anggota-grid">
+                <!-- Daftar Anggota (urut sesuai list) -->
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">RIFQI</div></div>
+                <div class="card-anggota">                   <div class="foto-kecil" style="width:80px; height:80px; overflow:hidden; border-radius:50%; margin:0 auto;">
+    <img src="https://i.ibb.co.com/DDN6nPzy/u1f633-u1f633-2.png" 
+         style="width:100%; height:100%; object-fit:cover;"
+         alt="Foto Ayub">
+</div>
+<div class="nama-anggota">AYUB</div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">AZAM</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">EGA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">TASYA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">MIKA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">SULTAN</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">CEVIN</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">AL MAHI</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">GALANG</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">ARKANZA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">SITI</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">AZIZAH</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">RADIT</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">M. HABIB</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">HABIB S</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">REZA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">ZAKI</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">FAUZIA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">VIONA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">RAHEL</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">RAFIKA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">AQILA A</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">AQILA K</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">SRI</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">ODI</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">DANIEL</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">INAYA</div></div>
+                <div class="card-anggota"><div class="foto-kecil">👤</div><div class="nama-anggota">IRGI</div></div>
+            </div>
+            
+            <!-- Total anggota -->
+            <div style="text-align: center; margin-top: 25px; color: #cfaaff;">
+                ⭐ Total: 4 Pengurus Inti + 29 Anggota = <strong>33 Siswa</strong> ⭐
+            </div>
+        </div>
+        
+        <!-- FOOTER -->
+        <div class="footer-note">
+            ✦ KALO ADA YG KURANG CHAT TIKTOK AYUB✦<br> 👑😁
+        </div>
+        
+    </div>
+</body>
+</html>
